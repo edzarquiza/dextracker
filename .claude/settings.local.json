@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(winget install:*)",
+      "Bash(git --version)",
+      "Bash(git config:*)",
+      "Bash(gh auth:*)",
+      "Bash(npm --version)",
+      "Bash(npm show:*)",
+      "Bash(npm install:*)",
+      "Bash(timeout 8 node server.js)"
+    ]
+  }
+}
